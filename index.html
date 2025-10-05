@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="estilo.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="index.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="buscador">
+    <input type="text" id="buscar" />
+    <button id="boton-buscar">Buscar</button>
+    </div>
+    <div class="container">
+      <h1 id="nombre">ZERAORA</h1>
+      <img src="./assets/cabecera.png" width="300" id="imagen_principal"/>
+
+      <h2>Stats:</h2>
+      <ul id="stats">
+        <li>HP: 88</li>
+        <li>Attack: 112</li>
+        <li>Defense: 75</li>
+        <li>Special-attack: 102</li>
+        <li>Special-defense: 80</li>
+        <li>Speed: 143</li>
+      </ul>
+
+      <h2>Sprites:</h2>
+
+      <div class="sprites">
+      <img src="./assets/front_default.gif" id="sprite1" height="100" />
+      <img src="./assets/back_deafult.gif" id="sprite2" height="100" />
+      <img src="./assets/front_shiny.gif" id="sprite3" height="100"/>
+      <img src="./assets/back_shiny.gif" id="sprite4" height="100"/>
+      </div>
+
+
+      <h2>Sonido:</h2>
+      <audio controls id="sonido">
+        <source src="./assets/cries_pokemon_latest_807.ogg" type="audio/mpeg" />
+      </audio>
+    </div>
+  </body>
+</html>
